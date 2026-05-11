@@ -3,14 +3,15 @@
 import { motion } from "framer-motion";
 import Image from "next/image";
 import { useLanguage } from "@/context/LanguageContext";
+import heroImg from "../../public/image/hero.png";
 
 const images = [
-  "/image/hero.png",
-  "/image/hero.png",
-  "/image/hero.png",
-  "/image/hero.png",
-  "/image/hero.png",
-  "/image/hero.png",
+  heroImg,
+  heroImg,
+  heroImg,
+  heroImg,
+  heroImg,
+  heroImg,
 ];
 
 export default function Gallery() {

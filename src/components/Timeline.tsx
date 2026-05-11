@@ -3,6 +3,7 @@
 import { motion } from "framer-motion";
 import Image from "next/image";
 import { useLanguage } from "@/context/LanguageContext";
+import heroImg from "../../public/image/hero.png";
 
 export default function Timeline() {
   const { t, isRtl } = useLanguage();
@@ -12,19 +13,19 @@ export default function Timeline() {
       date: t.timelineBeginning,
       title: t.timelineBeginning,
       description: t.timelineBeginningDesc,
-      image: "/image/hero.png",
+      image: heroImg,
     },
     {
       date: t.timelineJourney,
       title: t.timelineJourney,
       description: t.timelineJourneyDesc,
-      image: "/image/hero.png",
+      image: heroImg,
     },
     {
       date: t.timelinePromise,
       title: t.timelinePromise,
       description: t.timelinePromiseDesc,
-      image: "/image/hero.png",
+      image: heroImg,
     },
   ];
 

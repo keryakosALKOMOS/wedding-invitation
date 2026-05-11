@@ -4,6 +4,7 @@ import { motion, useScroll, useTransform } from "framer-motion";
 import { useEffect, useState } from "react";
 import Image from "next/image";
 import { useLanguage } from "@/context/LanguageContext";
+import heroImg from "../../public/image/hero.png";
 
 export default function Hero() {
   const { scrollY } = useScroll();
@@ -48,7 +49,7 @@ export default function Hero() {
     <section className="relative h-screen w-full overflow-hidden flex items-center justify-center">
       <motion.div style={{ y: y1 }} className="absolute inset-0 w-full h-full">
         <Image
-          src="/image/hero.png"
+          src={heroImg}
           alt="Mina and Marina"
           fill
           className="object-cover object-center opacity-60"

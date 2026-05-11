@@ -3,6 +3,7 @@
 import { motion } from "framer-motion";
 import { useLanguage } from "@/context/LanguageContext";
 import { useEffect, useState } from "react";
+import heroImg from "../../public/image/hero.png";
 
 export default function Footer() {
   const { t, isRtl } = useLanguage();
@@ -18,7 +19,8 @@ export default function Footer() {
         <motion.div
           animate={{ scale: [1, 1.1, 1] }}
           transition={{ duration: 20, repeat: Infinity, ease: "linear" }}
-          className="w-full h-full bg-[url('/image/hero.png')] bg-cover bg-center opacity-20"
+          className="w-full h-full bg-cover bg-center opacity-20"
+          style={{ backgroundImage: `url(${heroImg.src})` }}
         />
         <div className="absolute inset-0 bg-gradient-to-t from-black via-black/80 to-transparent" />
       </div>
